@@ -1,6 +1,6 @@
 ![PeekPick: Swap what you have for what you need. No money. Barter marketplace.](assets/cover.png)
 
-PeekPick is a swipe-to-swap barter marketplace I co-founded where people trade items directly with no money involved.
+PeekPick is a swipe-to-swap barter marketplace I designed and built where people trade items directly with no money involved.
 
 Live app: https://peek-pick-final.vercel.app
 
@@ -11,8 +11,6 @@ Most resale marketplaces turn unwanted items into cash transactions, pricing neg
 ## What I designed
 
 I moved the interface to a swipe-first card stack with a warm blush canvas (`#FFEAE0`), deep cocoa ink (`#3A1A1A`), and emerald (`#047857`) for the primary want-to-trade action. Dark mode uses a warm cocoa palette so both themes read as the same app. Guest visitors can browse seeded items immediately before signing up to swap or chat.
-
-[ASK RAIN: Who are your PeekPick co-founders/teammates and what role did each person hold?]
 
 ## What I built
 
