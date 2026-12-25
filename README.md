@@ -20,8 +20,6 @@ The app lives in `peek-pick-swap-main/`. The frontend uses Vite, React 18, TypeS
 
 Every text color and scrim on the blush canvas and user photos was measured for WCAG contrast before shipping. The original muted reference tint (`#A07570`) measured 3.43:1 on blush, so it was darkened to `#7A4E48` (6.0:1) for readable body text. The emerald action color was set to `#047857` (5.5:1 on white) because brighter greens fail text contrast on filled buttons.
 
-[ASK RAIN: Is there a product decision on PeekPick, such as leaving cash completely out or adding Super Swaps, that you want to explain in your own words?]
-
 ## How to run it
 
 ```sh
